@@ -107,7 +107,7 @@
     "typescript": "3.5.1",
     "web-stream-tools": "0.0.1",
     "web-streams-polyfill": "2.0.3",
-    "webpack": "4.29.0",
+    "webpack": "5.104.1",
     "xml2js": "0.4.19"
   },
   "engines": {
